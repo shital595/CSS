@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grad1{
+            height:400px;
+            width:400px;
+            background-color: red;
+            background-image:radial-gradient(red,yellow,green);
+        }
+
+        #grad2{
+            height:400px;
+            width:400px;
+            background-color: red;
+            background-image:radial-gradient(red 5%,yellow 15%,green 60%);
+        }
+        #grad3{
+            height:200px;
+            background-color: red;
+            background-image:linear-gradient(red ,orange,yellow,green,blue,indigo,violet) ;
+        }
+
+        #grad4{
+            height:200px;
+            background-color: red;
+            background-image: linear-gradient(to right,red,orange,yellow,green,blue,indigo,violet);
+        }
+    </style>
+</head>
+<body>
+    <div id="grad1"></div>
+    <br>
+    <div id="grad2"></div>
+    <br>
+    <div id="grad3"></div>
+    <br>
+    <div id="grad4"></div>
+</body>
+</html>

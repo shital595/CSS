@@ -1,0 +1,24 @@
+div{
+    height:100px;
+    width:100px;
+    background-color: aqua;
+    border:2px solid black;
+    display:inline-block;
+}
+
+#box{
+    position:static;
+    top:50px;
+    bottom:50px;
+}
+
+#box2{
+    position:relative;
+    top:10px;
+    left:10px;
+}
+
+#box3{
+    position:absolute;
+    top:10px;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            text-align: center;
+        }
+
+        div{
+            border:1px solid #adadad;
+            padding:10px;
+            width:50%;
+            margin:30px auto;
+        }
+        .hvb{
+            box-shadow: 5px 10px 15px;
+        }
+
+        .hvbs{
+            box-shadow: 5px 10px 15px 10px;
+        }
+
+        .hvbsc{
+            box-shadow: 5px 10px 15px 10px blue;
+        }
+
+        .box-inset{
+            box-shadow: 5px 10px 10px 10px yellow inset;
+
+        }
+
+        .box-initial{
+
+            box-shadow: 5px 10px 10px 10px yellow initial;
+
+        }
+
+        .box-none{
+            box-shadow:none;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="hvb">
+        <h3>This div shows only h-offset,v-offset and blur</h3>
+    </div>
+
+    <div class="hvbs">
+        <h3>This div shows only h-offset,v-offset blur and spread</h3>
+    </div>
+
+    <div class="hvbsc">
+        <h3>This div shows only h-offset,v-offset blur and spread</h3>
+    </div>
+
+    <div class="box-inset">
+        <h3>This div shows shadow with inset property</h3>
+    </div>
+
+    <div class="box-initial">
+        <h3>This div shows shadow with initial property </h3>
+    </div>
+
+    <div class="box-none">
+        <h3>This div shows shadow with none property </h3>
+    </div>
+
+
+
+</body>
+</html>

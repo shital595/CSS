@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align:center;
+        }
+       div{
+        margin:0 auto;
+       width:200px;
+       border:1px solid #adadad;
+       background-color: lightgreen;
+       padding:20px;
+        }
+    </style>
+</head>
+<body>
+    <button onclick="hideshow()">hide and show</button>
+    <br>
+    <br>
+    <div id="myDiv">
+        this is division that will get hide and show.
+    </div>
+    <p>
+        the above div will hide and show on click of the button.
+    </p>
+
+    <script>
+        function hideshow(){
+           if(document.getElementById("myDiv").style.visibility=="visible"){
+            (document.getElementById("myDiv").style.visibility="hidden");
+           }else{
+            (document.getElementById("myDiv").style.visibility="visible");
+           }
+
+            }
+       
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        p{
+
+            text-align:center
+        }
+
+        .shadow-fuzzy{
+            font-size: 30px;
+            text-shadow: 3px 3px 3px green;
+        }
+
+        .shadow-multiple{
+            font-size: 30px;
+            text-shadow: -3px -3px 3px green ,3px 3px 3px blue;
+        }
+
+        .shadow-glow{
+            background-color: black;
+            text-shadow:0 0 0.1em cyan;
+            font-size: 50px;
+        }
+       
+    </style>
+</head>
+<body>
+    <p style="text-shadow: 3px 3px red;">simpe shadow</p>
+
+    <p class="shadow-fuzzy">fuzzy shadow</p>
+
+    <p class="shadow-multiple">multiple shadow</p>
+
+    <p class="shadow-glow">glow effect</p>
+</body>
+</html>

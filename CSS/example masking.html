@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of masking  using image </title>
+    <style>
+        body{
+            text-align: center;
+        }
+
+        img{
+            width:200px;
+            height:100px;
+        }
+
+        #masked{
+            width:200px;
+            height:100px;
+            -webkit-mask-box-image:url('mask image.jpeg') ;
+
+        }
+    </style>
+</head>
+<body>
+    <h2>This is an example of masking </h2>
+    <h3>Original image</h3>
+    <img src="lbsnaa1.jpeg">
+    <img src="mask image.jpeg" >
+
+    <h1>Using masking effect</h1>
+
+    <img src="lbsnaa1.jpeg" id="masked">
+
+</body>
+</html>
